@@ -1,0 +1,130 @@
+*{
+    font-family: "Lato", sans-serif;
+    color: var(--primary);
+    background: var(--secondary);
+}
+
+h1, h2, h3, h4, h5, .h1, .h2, .h3, .h4, .h5{
+    font-family: "Playfair Display", serif;
+    color: var(--primary);
+}
+
+h2{
+    font-family: "Playfair Display", serif;
+    color: var(--accent);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+}
+img{
+    border-radius: 10px;
+
+}
+.card-body{
+    background-color: white;
+    border-radius: 10px;
+}
+
+.contenitore-cards{
+    background-color: white;
+    
+}
+
+h4{
+    
+    font-family: "Lato", sans-serif;
+    font-style: italic;
+    color: var(--secondary);
+
+}
+
+#navbar{
+    background-color: white;
+    
+    
+
+}
+:root{
+    --primary: #0F0F0F;
+    --secondary: #F8F8F8;
+    --accent: #D4A52C;
+}
+
+.bg-p{
+    background-color: var(--primary);
+}
+
+.bg.s{
+        background-color: var(--secondary);
+
+    }
+.bg-a{
+    background-color: var(--accent);
+}
+
+.text-a{
+color:var(--accent)!important;
+}
+
+.text-p{
+    color: var(--primary)!important;
+}
+
+.text-s{
+    color: var(--secondary)!important;
+}
+.btn{
+    background-color: #D4A52C;
+    font-family:"Playfair Display", serif; 
+    color: var(--secondary);
+    border: 3px solid var(--primary);
+    width: 110px;
+    text-align: center;
+    display: block;
+    margin:  0 auto;
+
+}
+
+.btn:hover{
+    background-color: black;
+    color:#D4A52C;
+    border-color: #D4A52C;
+    
+}
+
+
+#hero{
+    background-image: linear-gradient(#0f0f0fe1, #0f0f0f50), url("sfondo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+}
+
+.logo{
+    height: 30px;
+    width: 50px;
+    padding: 5px;
+    
+}
+
+
+.cont-titolo, h1, h4{
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.carosello{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+}
