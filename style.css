@@ -1,86 +1,32 @@
+/* BASE CSS */
+
 :root{
     --primary: #0F0F0F;
     --secondary: #F8F8F8;
     --accent: #D4A52C;
 }
 
-*{
+body{
     font-family: "Lato", sans-serif;
     color: var(--primary);
     background: var(--secondary);
 }
 
-h1, h2, h3, h4, h5, .h1, .h2, .h3, .h4, .h5{
-    font-family: "Playfair Display", serif;
-    color: var(--primary);
-}
-
-h2{
-    font-family: "Playfair Display", serif;
-    color: var(--accent);
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    align-items: center;
-    background-color: white;
-}
-img{
-    border-radius: 10px;
-
-}
-.card-body{
-    background-color: white;
-    border-radius: 10px;
-}
-
-.contenitore-cards{
-    background-color: white;
-    
-}
-
-h4{
-    
-    font-family: "Lato", sans-serif;
-    font-style: italic;
-    color: var(--secondary);
-
-}
-
-#navbar{
-    background-color: white;
-    
-    
-
-}
-
-p{font-family: "Playfair Display", serif;
-    text-align: center;
-}
-.contp{
-     background-image: linear-gradient(#0f0f0fe1, #0f0f0f50), url("sfondo.png");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;  
-}
-
-.contp1{
-    background-color: transparent;
-}
 
 .bg-p{
     background-color: var(--primary);
 }
 
 .bg.s{
-        background-color: var(--secondary);
-
-    }
+    background-color: var(--secondary);
+    
+}
 .bg-a{
     background-color: var(--accent);
 }
 
 .text-a{
-color:var(--accent)!important;
+    color:var(--accent)!important;
 }
 
 .text-p{
@@ -90,16 +36,60 @@ color:var(--accent)!important;
 .text-s{
     color: var(--secondary)!important;
 }
+
+/* FINE BASE CSS */
+
+h2{
+    font-family: "Playfair Display", serif;
+    color: var(--accent);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-color: transparent;
+}
+
+img{
+    border-radius: 10px;
+}
+
+h4{
+    
+    font-family: "Lato", sans-serif;
+    font-style: italic;
+    color: var(--secondary);
+}
+
+#navbar{
+    background-color: white;
+}
+
+p{
+    font-family: "Playfair Display", serif;
+    text-align: center;
+}
+
+.contp{
+    background-image: linear-gradient(#0f0f0fe1, #0f0f0f50), url("sfondo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;  
+}
+
+.contp1{
+    background-color: transparent;
+}
+
 .btn{
     background-color: #D4A52C;
     font-family:"Playfair Display", serif; 
     color: var(--secondary);
     border: 3px solid var(--primary);
-    width: 110px;
+    width: 90px;
     text-align: center;
     display: block;
     margin:  0 auto;
-
+    
 }
 
 .btn:hover{
@@ -108,7 +98,6 @@ color:var(--accent)!important;
     border-color: #D4A52C;
     
 }
-
 
 #hero{
     background-image: linear-gradient(#0f0f0fe1, #0f0f0f50), url("sfondo.png");
@@ -150,7 +139,7 @@ color:var(--accent)!important;
 .accordion-button, .accordion-body{
     background-color: var(--accent);
     color:var(--primary);
-
+    
 }
 
 .accordion-button:not(.collapsed){
@@ -160,6 +149,38 @@ color:var(--accent)!important;
 .accordion-button:focus{
     box-shadow: none;
 }
-.contenitorefiltri{
-    margin-left: 10px;
+
+.filtro{
+    font-family:"Playfair Display", serif; 
+    color: var(--primary);
+    text-align: center;
+
 }
+#priceInput{
+    -webkit-appearance: none;
+    appearance: none;
+    background-color: var(--primary);
+    width:100%;
+    height: 5px; 
+}
+
+#priceInput::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+   border-radius: 50%;
+   border: 3px solid var(--primary);
+   width: 20px;
+   height: 20px;
+   background: var(--accent);
+   cursor: pointer;
+}
+
+.form-check-input:checked{
+    background-color: var(--accent);
+    border-color: var(--accent);
+}
+
+
+/* MEDIA QUERIES 
+BTN */
+@media screen and(min-width: 768px) and (max-width: 1023px)

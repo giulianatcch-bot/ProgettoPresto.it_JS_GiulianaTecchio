@@ -14,7 +14,7 @@ window.addEventListener('scroll',()=> {
         brandTitle.classList.remove('text-p');
         brandTitle.classList.add('text-a');
         
-        logo.src = 'logo1.png';
+        logo.src = 'logo.png';
         
         
         
@@ -86,4 +86,3 @@ let observer = new IntersectionObserver((entries) => {
 
 observer.observe(productsCounter)
 
-//AOS
